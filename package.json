@@ -1,0 +1,13 @@
+{
+  "name": "arabic-rtl-toolkit",
+  "version": "1.0.0",
+  "description": "Zero-dependency helpers for Arabic document apps: bidi-safe numbers, Arabic count grammar, digit conversion, searchable-PDF layer ordering, RTL audit",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": { ".": "./src/index.js" },
+  "scripts": { "test": "node --test" },
+  "keywords": ["arabic", "rtl", "bidi", "pdf", "ocr", "i18n"],
+  "license": "MIT",
+  "author": "Islam Shaaban",
+  "engines": { "node": ">=18" }
+}
